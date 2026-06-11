@@ -1,0 +1,4 @@
+numero = int(input("Introduce un numero: "))
+
+print(f"El residuo de dividir {numero} entre 2 es {numero%2}")
+

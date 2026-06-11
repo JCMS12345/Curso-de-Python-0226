@@ -1,0 +1,61 @@
+# Python bytecode
+_pycache_/
+*.py[cod]
+*$py.class
+*.so
+
+# Entorno virtual
+.venv/
+venv/
+ENV/
+env/
+mi_web/
+
+# PyCharm
+.idea/
+*.iml
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+
+# Bases de datos
+*.db
+*.sqlite3
+*.sqlite
+db.sqlite3
+
+# Logs
+*.log
+
+# Variables de entorno
+.env
+.env.local
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Django
+*.pot
+*.pyc
+local_settings.py
+media/
+staticfiles/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Archivos de respaldo
+*.bak
+*.backup

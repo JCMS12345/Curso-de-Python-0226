@@ -1,0 +1,4 @@
+numero = int(input("Introduce un numero: "))
+
+print(round(numero ** 0.5,2))
+
